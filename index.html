@@ -1,1011 +1,228 @@
 <!DOCTYPE html>
-<html lang="zxx">
+<html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0RDTZRJH91"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-0RDTZRJH91');
-  </script>
-
-  <!-- Meta -->
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Essential meta tags -->
-  <meta property="og:title" content="Zach Stallings">
-  <meta property="og:description" content="Full-Stack Software Engineer Zach Stallings portfolio">
-  <meta property="og:image" content="https://zachstallings.dev/image/Embed.png">
-  <meta property="og:url" content="https://zachstallings.dev">
-
-  <!-- Optional meta tags -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zachary Stallings | Full Stack Software Engineer and QA Engineer</title>
+  <meta name="description" content="Portfolio of Zachary Stallings, a Full Stack Software Engineer and QA Engineer based in Ventura, California. Currently at QA Wolf, building for Toontown Rewritten and Toontown Content Packs.">
+  <meta name="theme-color" content="#0a0b0d">
+  <meta property="og:title" content="Zachary Stallings">
+  <meta property="og:description" content="Full Stack Software Engineer and QA Engineer.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Zach Stallings">
-
-  <!-- Essential meta tags -->
-  <meta name="twitter:card" content="Zach Stallings">
-  <meta name="twitter:title" content="Zach Stallings">
-  <meta name="twitter:description" content="Full-Stack Software Engineer Portfolio.">
-  <meta name="twitter:image" content="https://zachstallings.dev/image/Embed.png">
-
-  <!-- Favicon -->
-  <link rel="shortcut icon" href="image/favicon.ico" type="image/x-icon">
-  <link rel="icon" href="image/favicon.ico" type="image/x-icon">
-
-  <!-- Icons -->
-  <link rel="stylesheet" type="text/css" href="css/pe-icon-7-stroke.css">
-  <link rel="stylesheet" type="text/css" href="css/pe-helper.css">
-  <link rel="stylesheet" href="css/bootstrap-icons.css">
-  <link rel="stylesheet" type="text/css" href="css/all.min.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
-  <!-- Replace Font Awesome 5 with Font Awesome 6 -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
-  <!-- Fonts -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:wght@700;900&display=swap" rel="stylesheet">
-
-  <!-- CSS -->
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-  <link rel="stylesheet" href="css/swiper-bundle.min.css">
-  <link rel="stylesheet" href="css/leaflet.css">
-  <link rel="stylesheet" href="css/aos.css">
-  <link rel="stylesheet" type="text/css" href="css/style.css">
-
-  <title>Zachary Stallings | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#site-navbar" class="home-programmer dark-mode">
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- PRE LOADER -->
-  <div class="preloader js-preloader flex-center">
-	<div class="dots">
-	  <div class="dot"></div>
-	  <div class="dot"></div>
-	  <div class="dot"></div>
-	  <h1>Loading...</h1>
-	</div>
-  </div>
-
-
-  <!-- SITE HEADER -->
-	<header class="site-header" id="site-header">
-		<nav class="navbar navbar-expand-xl" id="site-navbar">
-		  <div class="container">
-			<div class="navbar-brand">
-				<a href="#">
-					<i class="fa-solid fa-code" style="color: #ffffff;"></i>
-					<span>Zach Stallings</span>
-				</a>
-			</div>
-		    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-		      <span class="navbar-toggler-icon"><i class="bi bi-list"></i></span>
-		    </button>
-		    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-		      <ul class="navbar-nav ms-auto mb-lg-0">
-		        <li class="nav-item">
-		          <a class="nav-link active" aria-current="page" href="#site-header">Home</a>
-		        </li>
-		        <li class="nav-item">
-		          <a class="nav-link" href="#about-section">About</a>
-		        </li>
-		        <li class="nav-item">
-		          <a class="nav-link" href="#portfolio-section">Portfolio</a>
-		        </li>
-		        <li class="nav-item">
-		        <li class="nav-item">
-		          <a class="nav-link" href="#contact-section">Contact</a>
-		        </li>
-		      </ul> <!-- .navbar-nav -->
-		    </div> <!-- .collapse -->
-		  </div> <!-- .container -->
-		</nav> <!-- .navbar -->
-
-	</header> <!-- .site-header -->
-
-	<!-- HERO AREA -->
-	<section class="hero-area" id="hero-area">
-		<div class="container">
-			<div class="hero-content d-flex justify-content-center">
-				<div class="row d-flex align-items-center justify-content-center">
-
-					<div class="col-xl-10 text-center content-block">
-						<img class="hero-main-img" src="image/selfie.jpg" alt="hero main image">
-						<h1 class="hero-head"><small>Hello There, I'm</small>Zach <strong>Stallings</strong></h1>
-						<p>
-							A <strong>Software Engineer</strong> who loves to work with
-							<span class="typer" id="main" data-words="React, Redux, JavaScript, Node.js, Express.js, Sequelize, Python, Flask, Django, AWS, TypeScript" data-delay="100" data-deleteDelay="1000"></span>
-							<span class="cursor" data-owner="main"></span>
-						</p>
-						<div class="link-group">
-							<a class="btn-main" href="https://www.zachstallings.dev/Zachary-Stallings-FullStack-Resume.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
-							<a class="btn-ghost" href="#about-section">About Me</a>
-						</div>
-					</div>
-
-				</div> <!-- .row -->
-			</div> <!-- .hero-content -->
-		</div> <!-- .container -->
-
-		<div id="particles-js" class="particles-js"></div>
-
-	</section> <!-- .hero-area -->
-
-	<!-- INTRO SECTION -->
-
-
-	<section class="about-section section-block" id="about-section" data-aos="fade-up">
-		<div class="container">
-			<div class="row">
-				<div class="col-xl-6 image-block" data-aos="fade-right" data-aos-delay="200" data-aos-duration="2000">
-					<div class="img-wrapper about-img-wrap" data-tilt data-tilt-max="10">
-						<img class="about-img-1 img-fluid" src="image/AboutMe1.png" alt="Zach Stallings Selfie">
-						<img class="about-img-2 img-fluid" src="image/AboutMe2.png" alt="Zach standing next to Toon Dog Flippy and lead producer for Toontown Rewritten">
-					</div>
-				</div>
-				<div class="col-xl-6 content-block" data-aos="fade-right" data-aos-delay="400" data-aos-duration="2000">
-					<h2>HELLO!</h2>
-					<p>
-						I'm a full-stack software engineer with over a year of hands-on experience. Having crafted three full-stack applications from scratch using a diverse array of technologies, I specialize in turning ideas into reliable software solutions. Trained at App Academy, I'm not only equipped with technical know-how but also a passion for problem-solving and innovation.
-					</p>
-					<div class="personal-details row">
-						<div class="col-md-6">
-							<ul class="personal-info">
-								<li>
-									<h4>Legal Full Name</h4>
-									<p>Zachary Stallings</p>
-								</li>
-								<li>
-									<h4>Email</h4>
-									<p>contact@zachstallings.dev</p>
-								</li>
-							</ul> <!-- .personal-info -->
-						</div> <!-- .col-md-6 -->
-						<div class="col-md-6">
-							<ul class="personal-info">
-								<li>
-									<h4>Education</h4>
-									<p>App Academy Full Stack Bootcamp</p>
-								</li>
-								<li>
-									<h4>Phone</h4>
-									<p>805-746-7123</p>
-								</li>
-							</ul> <!-- .personal-info -->
-						</div> <!-- .col-md-6 -->
-					</div> <!-- .personal-details -->
-					<div class="social-icons">
-						<a href="https://github.com/zachary5939" target="_blank" aria-label="Link to Zachary's GitHub">
-							<i class="fab fa-github fa-2x"></i>
-						</a>
-						<a href="https://www.linkedin.com/in/zachstallings/" target="_blank" aria-label="Link to Zachary's LinkedIn">
-							<i class="fab fa-linkedin fa-2x"></i>
-						</a>
-					</div>
-
-				</div>
-			</div> <!-- .row -->
-		</div> <!-- .container -->
-	</section> <!-- .about-section -->
-
-	<!-- SKILL SECTION -->
-<!-- SKILL SECTION -->
-<section class="skill-section section-block" id="skill-section">
-    <div class="container">
-        <div class="row">
-			<div class="col-xl-6 content-block" data-aos="fade-down" data-aos-duration="2000">
-				<h2><span>My Skills</span>I love seeing ideas come to life</h2>
-				<p class="lead">
-					From architecting robust databases with Python and Flask, crafting intuitive front-end pages with React and Redux, to devising seamless API endpoints for full-stack solutions.
-				</p>
-				<p class="lead">
-					Every project I undertake is fueled by passion and a deep understanding of technology's vast capabilities.
-					My dedication to excellence ensures that I consistently deliver solutions that exceed expectations.
-				</p>
-			</div>
-
-            <div class="col-xl-6 icon-row" data-aos="fade-down" data-aos-duration="2000">
-                <div class="icon-container">
-                    <div class="icon-text">HTML</div>
-                    <i class="fab fa-html5 logo-icon"></i>
-                </div>
-                <div class="icon-container">
-                    <div class="icon-text">CSS</div>
-                    <i class="fab fa-css3-alt logo-icon"></i>
-                </div>
-				<div class="icon-container">
-					<div class="icon-text">React</div>
-					<i class="fab fa-react logo-icon"></i>
-				</div>
-                <div class="icon-container">
-                    <div class="icon-text">JavaScript</div>
-                    <i class="fab fa-js-square logo-icon"></i>
-                </div>
-                <div class="icon-container">
-                    <div class="icon-text">Python</div>
-                    <i class="fab fa-python logo-icon"></i>
-                </div>
-				<div class="icon-container s3">
-                    <div class="icon-text s3">S3</div>
-                    <i class="fa-brands fa-aws"></i>
-                </div>
-            </div>
-        </div>
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand" aria-label="Back to top">
+        <span class="nav__mark" aria-hidden="true">ZS</span>
+        <span class="nav__name">Zachary Stallings</span>
+      </a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Primary">
+        <a href="#about" data-nav>About</a>
+        <a href="#experience" data-nav>Experience</a>
+        <a href="#projects" data-nav>Projects</a>
+        <a href="#skills" data-nav>Skills</a>
+        <a href="#contact" data-nav>Contact</a>
+        <a href="mailto:contact@zachstallings.dev" class="btn btn--primary btn--small nav__cta">Get in touch</a>
+      </nav>
     </div>
-</section>
+  </header>
 
-	<!-- PORTFOLIO SECTION -->
-	<section class="portfolio-section section-block" id="portfolio-section">
-		<div class="container">
-			<div class="section-title">
-				<h2>Portfolio</h2>
-				<p class="lead">
-					All of my projects I've had a wonderful time working on.
-				</p>
-			</div><!-- .section-title -->
-			<div class="button-group filter-button-group">
-				<!-- <button class="active" data-filter="*">All</button>
-				<button class="" data-filter=".programming">Full Stack Development</button>
-				<button class="" data-filter=".webservice">Web Service</button>
-				<button class="" data-filter=".development">Quality Assurance</button> -->
-			</div>
-			<div class="row grid" data-aos="fade-up" data-aos-duration="2000">
-				<div class="col-lg-4 col-md-6 grid-item programming">
-					<div class="box">
-			            <img src="image/portfolio/ICON-slacord.png" alt="slacord project logo">
-			            <div class="box-content">
-			            		<span class="category">Full Stack Project</span>
-			                <h3 class="title">App Academy</h3>
-			            </div>
-			            <div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal6"><i class="bi bi-plus-lg"></i></a></div>
+  <main id="main">
 
-			            <!-- Modal -->
-						<div class="modal fade" id="portfolioModal6" tabindex="-1" aria-labelledby="portfolioModal6" aria-hidden="true">
-						  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-						    <div class="modal-content">
+    <!-- Hero / Introduction -->
+    <section class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow reveal">
+            <span class="status"><span class="status__dot" aria-hidden="true"></span>Currently at QA Wolf</span>
+            <span class="eyebrow__sep" aria-hidden="true">/</span>
+            <span>Ventura, California</span>
+          </p>
+          <h1 class="hero__title reveal" data-delay="1">Zachary<br>Stallings<span class="accent">.</span></h1>
+          <p class="hero__role reveal" data-delay="2">Full Stack Software Engineer <span class="nowrap"><span class="hero__amp">and</span> QA Engineer</span></p>
+          <p class="hero__rotator reveal" data-delay="2">I build for the web, then I <span class="rotator" id="rotator"></span></p>
+          <p class="hero__text reveal" data-delay="3">
+            At <strong>QA Wolf</strong> I write and maintain Playwright and Appium test suites for web, iOS, and Android.
+            Outside of work I build web experiences for <strong>Toontown Rewritten</strong> and run
+            <strong>Toontown Content Packs</strong>, a community platform with over 800,000 downloads.
+          </p>
+          <div class="hero__actions reveal" data-delay="3">
+            <a href="#projects" class="btn btn--primary">See my projects</a>
+            <a href="#contact" class="btn btn--ghost">Contact me</a>
+          </div>
+        </div>
+        <div class="hero__media reveal" data-delay="2">
+          <div class="portrait__frame" aria-hidden="true"></div>
+          <div class="portrait">
+            <img src="assets/img/zach.jpg" alt="Zachary Stallings smiling in front of the Hollywood hills at sunset" width="960" height="960" fetchpriority="high">
+          </div>
+          <div class="portrait__tag">
+            <strong>Since 2014</strong>
+            <span>Building for the web</span>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span class="mono">Scroll</span>
+        <span class="scroll-cue__line"></span>
+      </div>
+    </section>
 
-						      <div class="modal-body">
-						      	<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-						        <div class="row item-content">
-						        	<div class="col-xl-12">
-						        		<img src="image/portfolio/slacord.gif" alt="portfolio image">
-						        	</div>
-									<div class="col-xl-8">
-										<div class="content-wrapper">
-											<h2 class="item-title">Slacord: A Discord Clone</h2>
-											<h5>Python, Flask, SQLAlchemy, React, Redux, AWS S3, Websockets</h5>
-											<p>
-												Slacord, inspired by the popular app Discord, is a fun and easy-to-use communication tool. It blends the simplicity of instant messaging with the excitement of social networking.
+    <!-- Tech ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track" id="tickerTrack"></div>
+    </div>
 
-												Want to chat with a friend? Slacord makes it a breeze. Plus, if you're looking to connect with a bigger group, you can create or join servers. This is great for gaming nights, study groups, or just hanging out online.
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num mono">01</span>
+          <h2 class="section__title">About</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__statement reveal">
+            <p class="statement">I build web apps, then I try my hardest to <em>break them.</em></p>
+          </div>
+          <div class="about__body reveal" data-delay="1">
+            <p>
+              Most engineers pick a side. I never did. I started building for the web in 2014 with a simple HTML and CSS site for
+              <strong>Toontown Content Packs</strong>. Twelve years later that same site is a full stack platform with user accounts,
+              creator profiles, two-factor authentication, and over 800,000 downloads.
+            </p>
+            <p>
+              Along the way I graduated from <strong>App Academy</strong>, spent years shipping web experiences and directing QA for
+              <strong>Toontown Rewritten</strong>, and joined <strong>QA Wolf</strong>, where I write and maintain automated test suites
+              for companies like Rippling, Rivian, and HireVue.
+            </p>
+            <p>
+              Building things and testing things use the same muscle: caring about the details nobody else notices.
+            </p>
+          </div>
+        </div>
+        <ul class="stats reveal" data-delay="1">
+          <li>
+            <span class="stats__num" data-count="800000" data-suffix="+">0</span>
+            <span class="stats__label">Content Pack downloads</span>
+          </li>
+          <li>
+            <span class="stats__num" data-count="9000">0</span>
+            <span class="stats__label">Unique visitors every month</span>
+          </li>
+          <li>
+            <span class="stats__num" data-count="100" data-suffix="+">0</span>
+            <span class="stats__label">Content creators with accounts</span>
+          </li>
+          <li>
+            <span class="stats__num" data-count="5" data-suffix=" min">0</span>
+            <span class="stats__label">Client response window at QA Wolf</span>
+          </li>
+        </ul>
+      </div>
+    </section>
 
-												The best part? Slacord uses real-time messaging, so you won't miss a beat in your conversations. We made Slacord with the idea of making online chats feel as natural and enjoyable as chatting face-to-face. Enjoy connecting with friends and making new ones!
-											</p>
-										</div>
-									</div>
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num mono">02</span>
+          <h2 class="section__title">Experience</h2>
+          <p class="section__lede">Where I have worked, and what I was responsible for.</p>
+        </div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
 
-						        	<div class="col-xl-4">
-						        		<div class="meta-wrapper">
-						        			<ul class="item-meta">
-												<li>Project Type: <span class="meta-value">Full Stack App</span></li>
-												<li>Institution: <span class="meta-value">App Academy</span></li>
-												<li>Duration: <span class="meta-value">1 Week Sprint</span></li>
-												<li>Role: <span class="meta-value">Full Stack Developer</span></li>
-												<li>Type: <span class="meta-value">Group Project</span></li>
-											</ul>
-											<a href="https://slacord.onrender.com" class="visit-site-btn" target="_blank">Checkout Slacord</a>
-						        		</div> <!-- .meta-wrapper -->
-						        	</div>
-						        </div> <!-- .row -->
-						      </div>
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num mono">03</span>
+          <h2 class="section__title">Projects</h2>
+          <p class="section__lede">Things I have built and tested. Swipe, tap a side card, or use the arrows to browse.</p>
+        </div>
+      </div>
 
-						    </div>
-						  </div>
-						</div>
-			        </div>
-				</div>
-				<div class="col-lg-4 col-md-6 grid-item development application">
-					<div class="box">
-			            <img src="image/portfolio/ICON-amazing.png" alt="Amazing project logo">
-			            <div class="box-content">
-			            		<span class="category">Full Stack Project</span>
-			                <h3 class="title">App Academy</h3>
-			            </div>
+      <div class="stage reveal" id="stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Project carousel">
+        <div class="scene" id="scene"></div>
+      </div>
 
+      <div class="container">
+        <div class="project-bar reveal" id="projectBar">
+          <button class="icon-btn" id="prevProject" type="button" aria-label="Previous project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+          </button>
+          <span class="projects__counter mono"><span id="projCur">01</span> / <span id="projTotal">01</span></span>
+          <div class="project-index" id="projectIndex" role="group" aria-label="All projects"></div>
+          <button class="icon-btn" id="nextProject" type="button" aria-label="Next project">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+          </button>
+        </div>
+        <div class="project-details" id="projectDetails" aria-live="polite"></div>
+      </div>
+    </section>
 
-			            <div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal5"><i class="bi bi-plus-lg"></i></a></div>
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num mono">04</span>
+          <h2 class="section__title">Skills</h2>
+          <p class="section__lede">Tools I reach for regularly, grouped by where they live in the stack.</p>
+        </div>
+        <div class="skills__list" id="skillsList"></div>
+      </div>
+    </section>
 
-			            <!-- Modal -->
-						<div class="modal fade" id="portfolioModal5" tabindex="-1" aria-labelledby="portfolioModal5" aria-hidden="true">
-						  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-						    <div class="modal-content">
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__num mono">05</span>
+          <h2 class="section__title">Contact</h2>
+        </div>
+        <p class="contact__statement reveal">Have a role, a&nbsp;project, or a&nbsp;bug nobody can find? <em>Let's talk.</em></p>
+        <div class="contact__cards">
+          <div class="contact-card reveal">
+            <span class="contact-card__label mono">Email</span>
+            <a class="contact-card__value" href="mailto:contact@zachstallings.dev">contact@<wbr>zachstallings.dev</a>
+            <button class="btn btn--ghost btn--small" type="button" data-copy="contact@zachstallings.dev">Copy</button>
+          </div>
+          <div class="contact-card reveal" data-delay="1">
+            <span class="contact-card__label mono">Phone</span>
+            <a class="contact-card__value" href="tel:+18057467123">805-746-7123</a>
+            <button class="btn btn--ghost btn--small" type="button" data-copy="805-746-7123">Copy</button>
+          </div>
+        </div>
+        <div class="contact__links reveal" id="socialLinks"></div>
+      </div>
+    </section>
 
-						      <div class="modal-body">
-						      	<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-						        <div class="row item-content">
-						        	<div class="col-xl-12">
-						        		<img src="image/portfolio/Amazing.gif" alt="portfolio image">
-						        	</div>
-						        	<div class="col-xl-8">
-						        		<div class="content-wrapper">
-							        		<h2 class="item-title">Amazing: Shopping App</h2>
-											<h5>JavaScript, React, Redux, Express, Sequelize, AWS S3</h5>
-											<p>
-												"Amazing" is a shopping application inspired by Amazon, built to replicate some of the platform's essential features. Users can browse products and add them to their cart. Adjusting the cart is easy, making the shopping process flexible and user-friendly.
-											</p>
-											<p>
-												Once an order is placed, users have a 5-minute window to make any changes before the product is shipped. This ensures users have ample time to revise their decisions if needed.
-											</p>
-											<p>
-												Product reviews are an essential part of the platform. To ensure the reliability of feedback, only users who've purchased a product can review it. Additionally, a wishlist feature is available, allowing users to save products they might be interested in for later.
-											</p>
-						        		</div>
-						        	</div>
-						        	<div class="col-xl-4">
-						        		<div class="meta-wrapper">
-						        			<ul class="item-meta">
-												<li>Project Type: <span class="meta-value">Full Stack App</span></li>
-												<li>Institution: <span class="meta-value">App Academy</span></li>
-												<li>Duration: <span class="meta-value">2 Week Sprint</span></li>
-												<li>Role: <span class="meta-value">Full Stack Developer</span></li>
-												<li>Type: <span class="meta-value">Solo Project</span></li>
-											</ul>
-											<a href="https://amazoning.onrender.com/" class="visit-site-btn" target="_blank">Visit Amazing</a>
-						        		</div> <!-- .meta-wrapper -->
-						        	</div>
-						        </div> <!-- .row -->
-						      </div>
+  </main>
 
-						    </div>
-						  </div>
-						</div>
-			        </div>
-				</div>
-				<div class="col-lg-4 col-md-6 grid-item application programming design">
-					<div class="box">
-			            <img src="image/portfolio/ICON-Meethere.png" alt="Meethere Project logo">
-			            <div class="box-content">
-			            	<span class="category">Full Stack Project</span>
-			                <h3 class="title">App Academy</h3>
-			            </div>
-			            <div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal4"><i class="bi bi-plus-lg"></i></a></div>
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>&copy; <span id="year">2026</span> Zachary Stallings</span>
+      <span>Built with HTML, CSS, and JavaScript. No frameworks, no build step.</span>
+      <a href="#top" class="footer__top">Back to top</a>
+    </div>
+  </footer>
 
-			            <!-- Modal -->
-						<div class="modal fade" id="portfolioModal4" tabindex="-1" aria-labelledby="portfolioModal4" aria-hidden="true">
-						  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-						    <div class="modal-content">
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-						      <div class="modal-body">
-						      	<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-						        <div class="row item-content">
-						        	<div class="col-xl-12">
-						        		<img src="image/portfolio/meethere.png" alt="portfolio image">
-						        	</div>
-						        	<div class="col-xl-8">
-						        		<div class="content-wrapper">
-							        		<h2 class="item-title">MeetHere: My first Full Stack App</h2>
-											<h5>JavaScript, React, Redux, Express, Sequelize</h5>
-											<p>
-												"MeetHere" is basic clone of MeetUp. "MeetHere" is a platform that allows users to create and join groups based on shared interests. It's inspired by MeetUp and aims to bring people together around common passions or activities.
-											</p>
-											<p>
-												Group owners have the privilege of creating events for their members, ensuring that every gathering is tailored to the group's focus. For those who aren't group owners, they can easily join and view upcoming events but won't have management capabilities for those events.
-											</p>
-											<p>
-												This design ensures a structured approach where group creators have control over the events linked to their groups, enhancing the experience for all members. Whether you're looking to view group events or create your own, "MeetHere" offers a seamless way to connect with like-minded individuals.
-											</p>
-						        		</div>
-						        	</div>
-						        	<div class="col-xl-4">
-						        		<div class="meta-wrapper">
-											<ul class="item-meta">
-												<li>Project Type: <span class="meta-value">Full Stack App</span></li>
-												<li>Institution: <span class="meta-value">App Academy</span></li>
-												<li>Duration: <span class="meta-value">2 Week Sprint</span></li>
-												<li>Role: <span class="meta-value">Full Stack Developer</span></li>
-												<li>Type: <span class="meta-value">Solo Project</span></li>
-											</ul>
-											<a href="https://project-meet.onrender.com/" class="visit-site-btn" target="_blank">Visit MeetHere</a>
-						        		</div> <!-- .meta-wrapper -->
-						        	</div>
-						        </div> <!-- .row -->
-						      </div>
-
-						    </div>
-						  </div>
-						</div>
-			        </div>
-				</div>
-				<div class="col-lg-4 col-md-6 grid-item design application">
-					<div class="box">
-			            <img src="image/portfolio/TTCP.png" alt="portfolio image">
-			            <div class="box-content">
-			            		<span class="category">Download Portal</span>
-			                <h3 class="title">Toontown Content Packs</h3>
-			            </div>
-			            <div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal3"><i class="bi bi-plus-lg"></i></a></div>
-
-			            <!-- Modal -->
-						<div class="modal fade" id="portfolioModal3" tabindex="-1" aria-labelledby="portfolioModal3" aria-hidden="true">
-						  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-						    <div class="modal-content">
-
-						      <div class="modal-body">
-						      	<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-						        <div class="row item-content">
-						        	<div class="col-xl-12">
-						        		<img src="image/portfolio/ContentPack.gif" alt="portfolio image">
-						        	</div>
-						        	<div class="col-xl-8">
-						        		<div class="content-wrapper">
-							        		<h2 class="item-title">Toontown Content Packs</h2>
-											<h5>Panda3D, HTML, CSS, JavaScript</h5>
-											<p>
-												Toontown Content Packs offer players a refreshed gaming experience by reimagining the aesthetics of the beloved game Toontown. These packs, serving as texture enhancements, transform both visuals and sounds to offer an entirely new perspective of Toontown.
-											</p>
-											<p>
-												Built using Panda3D, these Content Packs are essentially multifiles that, when placed into specific game directories, override the default Toontown assets. This alteration allows players to experience customized visuals and audios, ranging from retextured in-game elements to revamped background scores.
-											</p>
-											<p>
-												At the age of 14, using a template, I ventured into web development by creating contentpacks.net. While initially designed to host the Content Packs I crafted during my younger years, the site eventually evolved into a hub showcasing the diverse offerings of the Toontown Community. Though I haven't updated it since completing the Full Stack Software Engineering course at App Academy, I remain immensely proud of what contentpacks.net represents.
-											</p>
-											<p>
-												contentpacks.net proudly stands as the go-to hub for these transformative packs, hosting and offering them at no cost to the community. Since its inception, the site has witnessed over 590,000 Content Pack downloads and continues to attract approximately 8,500 unique visitors every month.
-											</p>
-						        		</div>
-						        	</div>
-						        	<div class="col-xl-4">
-						        		<div class="meta-wrapper">
-						        			<ul class="item-meta">
-						        				<li>Project Type: <span class="meta-value">Download Portal</span></li>
-						        				<li>Average Traffic: <span class="meta-value">7.5k - 9k a month</span></li>
-						        				<li>Total Packs Downloaded: <span class="meta-value">610,000+</span></li>
-						        				<li>Task: <span class="meta-value">Frontend Development</span></li>
-						        				<li>Website Age: <span class="meta-value">11 Years</span></li>
-												<a href="https://contentpacks.net/" class="visit-site-btn" target="_blank">Visit Content Packs</a>
-						        			</ul>
-						        		</div> <!-- .meta-wrapper -->
-						        	</div>
-						        </div> <!-- .row -->
-						      </div>
-
-						    </div>
-						  </div>
-						</div>
-			        </div>
-				</div>
-				<div class="col-lg-4 col-md-6 grid-item programming design">
-					<div class="box">
-						<img src="image/portfolio/TTRQA.png" alt="portfolio image">
-						<div class="box-content">
-							<span class="category">Quality Assurance</span>
-							<h3 class="title">Toontown Rewritten</h3>
-						</div>
-						<div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal2"><i class="bi bi-plus-lg"></i></a></div>
-
-						<!-- Modal -->
-						<div class="modal fade" id="portfolioModal2" tabindex="-1" aria-labelledby="portfolioModal2" aria-hidden="true">
-							<div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-								<div class="modal-content">
-									<div class="modal-body">
-										<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-										<div class="row item-content">
-											<div class="col-xl-12">
-												<!-- Embed YouTube video -->
-												<iframe width="1100" height="720" src="https://www.youtube.com/embed/iNalvP3wphg" frameborder="0" allowfullscreen></iframe>
-											</div>
-											<div class="col-xl-8">
-												<div class="content-wrapper">
-													<h2 class="item-title">Toontown Rewritten</h2>
-													<h5>Panda3D, Notion, Communication, Constructive Feedback, Python</h5>
-													<p>
-														Toontown Rewritten stands as a nostalgic yet rejuvenated beacon for Disney's Toontown Online enthusiasts. Our revival of the beloved game has now spanned a longer timeframe than the original, which Disney ceased operations on. Our commitment and passion for Toontown are evident in our efforts to keep its spirit alive and thriving.
-													  </p>
-													  <p>
-														One of the most notable contributions to this legacy is the "Sellbot Task Force" update. This expansion is the most substantial addition to Toontown since 2008, offering over 50 hours of original content. Every element and feature of this expansion was conceived, designed, and implemented from scratch by our dedicated team. We strive to craft new content that meets and exceeds industry benchmarks in gameplay quality and stringent moderation standards.
-													  </p>
-													  <p>
-														As the Quality Assurance Director for the Toontown Remastered project, I lead the initiative to remaster nearly every in-game asset originally created in the 2000s. This involves overseeing the entire quality assurance process to ensure that each remastered asset meets our high standards and significantly enhances the overall player experience. My leadership in this role ensures that our team maintains a meticulous approach to quality and consistency across all assets.
-													  </p>
-													  <p>
-														I am also responsible for meticulously documenting and reporting bugs on Notion with reproducible steps to aid our game developers in resolving them swiftly. I also analyzed game logs for potential crash culprits. My responsibilities extended beyond bug reports to include effective communication with diverse departments and offering constructive feedback, all in pursuit of a seamless and immersive gaming experience for our community.
-													  </p>
-												</div>
-											</div>
-											<div class="col-xl-4">
-												<div class="meta-wrapper">
-													<ul class="item-meta">
-														<li>Job Title: <span class="meta-value">QA Director</span></li>
-														<li>Team Member Since: <span class="meta-value">April 2021</span></li>
-														<li>Task: <span class="meta-value">Web and Game testing</span></li>
-													</ul>
-													<a href="https://www.toontownrewritten.com" class="visit-site-btn" target="_blank">Visit Toontown Rewritten</a>
-												</div> <!-- .meta-wrapper -->
-											</div>
-										</div> <!-- .row -->
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6 grid-item development design">
-					<div class="box">
-			            <img src="image/portfolio/TTRWEB.png" alt="portfolio image">
-			            <div class="box-content">
-			            		<span class="category">Full Stack Development</span>
-			                <h3 class="title">Toontown Rewritten</h3>
-			            </div>
-			            <div class="icon-box"><a href="#" data-bs-toggle="modal" data-bs-target="#portfolioModal1"><i class="bi bi-plus-lg"></i></a></div>
-
-
-						<div class="modal fade" id="portfolioModal1" tabindex="-1" aria-labelledby="portfolioModal1" aria-hidden="true">
-						  <div class="modal-dialog modal-dialog-scrollable modal-dialog-centered modal-xl">
-						    <div class="modal-content">
-
-								<div class="modal-body">
-									<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"><i class="bi bi-x"></i></button>
-									<div class="row item-content">
-									  <div class="col-xl-12">
-										<img id="portfolio-image" src="image/portfolio/ToonFestWeb.gif" alt="portfolio image">
-									  </div>
-									  <div class="col-xl-8">
-										<div class="content-wrapper">
-										  <h2 class="item-title">Toontown Rewritten</h2>
-										  <h5>Python, SCSS, Django, Redis, CI/CD, Gitlab, Collaboration</h5>
-							        		<p>
-												As a Full Stack Web Developer at Toontown Rewritten, I have the privilege of contributing to the resurgence of Disney's Toontown Online, a cherished video game that has captivated a vast community of players over the years. Our project operates on a non-profit basis, and I'm committed to upholding confidentiality through a Non-Disclosure Agreement (NDA), which limits the details I can share about our ongoing ventures.
-											</p>
-											<p>
-												One of my key responsibilities involves working on website updates for ToonFest, an exclusive event that gathers Toontown enthusiasts at various gaming conventions. The event showcases the latest updates from our team, offers attendees a selection of free merchandise, and features a Q&A panel with the original creators of Toontown. Additionally, I am continually involved in website maintenance and upgrades, ensuring our platform remains up-to-date and engaging for our users.
-											</p>
-											<p>
-												I regularly collaborate with UX/UI designers to bring their mockups to life, ensuring the final product aligns with their vision and provides an engaging user experience. This collaborative effort with the Toontown Rewritten creative media team involves translating their design concepts into functional, visually appealing web pages.
-											</p>
-											<p>
-												Recently, I helped lead the transition of Toontown Rewritten’s website backend from Java to Django (Python), significantly improving development efficiency and reducing maintenance complexity. This shift has empowered a broader team of Python-skilled developers to contribute more effectively, accelerating feature updates and fostering a collaborative development environment.
-											</p>
-						        		</div>
-						        	</div>
-						        	<div class="col-xl-4">
-						        		<div class="meta-wrapper">
-						        			<ul class="item-meta">
-						        				<li>Job Title: <span class="meta-value">Full Stack SWE</span></li>
-						        				<li>Team Member Since: <span class="meta-value">April 2021</span></li>
-						        				<li>Task: <span class="meta-value">Web Dev, Frontend, Backend</span></li>
-												<a href="https://www.toontownrewritten.com/" class="visit-site-btn" target="_blank">Visit Toontown Rewritten</a>
-						        			</ul>
-						        		</div>
-						        	</div>
-						        </div>
-						      </div>
-
-						    </div>
-						  </div>
-						</div>
-			        </div>
-				</div>
-			</div> <!-- .row -->
-		</div> <!-- .container -->
-		<!-- <div class="design-elements">
-			<img class="de-portfolio-1 elem-updown" src="image/design-elements/portfolio-element-1.png" alt="portfolio element 1">
-			<img class="de-portfolio-2 elem-updown" src="image/design-elements/portfolio-element-2.png" alt="portfolio element 2">
-		</div> .design-elements -->
-	</section> <!-- .portfolio-section -->
-
-	<!-- SERVICE SECTION -->
-	<!-- <section class="service-section section-block" id="service-section">
-		<div class="container">
-			<div class="section-title dark">
-				<h2>Service</h2>
-				<p class="lead">
-					Duis aute irure dolor in reprehen pteur sint occaecat cupidatat non
-					proident, sunt in culim id est.
-				</p>
-			</div>
-			<div class="row">
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-monitor"></i></div>
-						<h3>Desktop Apps</h3>
-						<p>
-							Yeprehe nderit in voluptate velit esse prehen pteur sint occaecat cupidat
-							cillum dolore eu fugiat nulla pan
-							proide ulpa rum.
-						</p>
-					</div>
-				</div>
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="200">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-joy"></i></div>
-						<h3>Mobile Apps</h3>
-						<p>
-							Nulla sit amet maximus mass abitur et pharetra metus nec hendrerit enim iam condime justo at luctus ore pag torem comodo.
-						</p>
-					</div>
-				</div>
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="400">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-display2"></i></div>
-						<h3>Web Development</h3>
-						<p>
-							Donec sed magna uspen disse ac males uasuda lacus orekom nipsume dolor sit amet ectetur adip iscing elit eget ullamc dana.
-						</p>
-					</div>
-				</div>
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="600">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-lock"></i></div>
-						<h3>Security System</h3>
-						<p>
-							Det esse prehen pteur sint occaecat cupidat cillum dolore eu fugiat nulla kopa samsu kopa kidye je tare pan ontor ja ulpa rum.
-						</p>
-					</div>
-				</div>
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="800">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-edit"></i></div>
-						<h3>Custom Algorithm</h3>
-						<p>
-							Quisque ultricies nibh eu sapien convallis, at sollicitudin lacus mattis. Ut fringilla, eros vitae consequa proide nesha.
-						</p>
-					</div>
-				</div>
-				<div class="col-xl-4 col-lg-6" data-aos="fade-up" data-aos-delay="1000">
-					<div class="content-wrapper service-tilt" data-tilt data-tilt-max="15">
-						<div class="icon-box"><i class="pe-7s-coffee"></i></div>
-						<h3>Web Consulting</h3>
-						<p>
-							Aliquam aliquam mi nisl, quis condim entum felis auctor vita sellus egestas eros scelerisque suscipit impe rdiet eque nulla.
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-		<div class="design-elements">
-			<img class="de-service-1 elem-updown" src="image/design-elements/service-element-1.png" alt="service element 1">
-			<img class="de-service-2 elem-updown" src="image/design-elements/service-element-2.png" alt="service element 2">
-			<img class="de-service-3 elem-updown" src="image/design-elements/service-element-3.png" alt="service element 3">
-		</div>
-	</section> -->
-
-	<!-- FEATURES SECTION -->
-	<!-- <section class="features-section section-block" id="features-section">
-		<div class="container">
-			<div class="row">
-				<div class="col-xl-6 image-block" data-aos="fade-right" data-aos-duration="1500">
-					<div class="image-wrapper">
-						<img class="img-fluid feature-photo" src="image/feature-photo.png" alt="features photo" data-tilt data-tilt-max="10">
-					</div>
-				</div>
-				<div class="col-xl-6 content-block" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="400">
-					<h2 class="block-title"><span>Why work with me</span>Best result with top user experience</h2>
-					<p>
-						Duis aute irure dolor in reprehenderit in voluptate velit esse
-						cillum dolore eureh lit anim id est laborum.
-					</p>
-					<ul class="features-list">
-						<li class="d-flex align-items-start">
-							<div class="icon-block">
-								<div class="icon-box"><i class="pe-7s-umbrella"></i></div>
-							</div>
-							<div class="content-wrapper">
-								<h4>Lifetime Support</h4>
-
-								<p>
-									Excepteur sint occaecat cupidatat non
-									proident, sunt in culpa qui officia mollit anim id est laborum.
-								</p>
-							</div>
-
-						</li>
-						<li class="d-flex align-items-start">
-							<div class="icon-block">
-								<div class="icon-box"><i class="pe-7s-box2"></i></div>
-							</div>
-							<div class="content-wrapper">
-								<h4>No Coding Required</h4>
-
-								<p>
-									Excepteur sint occaecat cupidatat non
-									proident, sunt in culpa qui officia mollit anim id est laborum.
-								</p>
-							</div>
-
-						</li>
-						<li class="d-flex align-items-start">
-							<div class="icon-block">
-								<div class="icon-box"><i class="pe-7s-refresh-2"></i></div>
-							</div>
-							<div class="content-wrapper">
-								<h4>Regular Updates</h4>
-
-								<p>
-									Excepteur sint occaecat cupidatat non
-									proident, sunt in culpa qui officia mollit anim id est laborum.
-								</p>
-							</div>
-
-						</li>
-					</ul>
-				</div>
-			</div>
-		</div>
-	</section> -->
-
-	<!-- TESTIMONIAL SECTION -->
-	<!-- <section class="testimonial-section section-block" id="testimonial-section">
-		<div class="container">
-			<div class="section-title dark">
-				<h2>Testimonials</h2>
-				<p class="lead">
-					Duis aute irure dolor in reprehen pteur sint occaecat cupidatat non
-					proident, sunt in culim id est.
-				</p>
-			</div>
-			<div class="testimonial-carousel swiper">
-				<div class="swiper-wrapper">
-					<div class="testimonial-item swiper-slide">
-						<div class="item-wrapper">
-							<div class="quote-icon">
-								<img src="image/quote-icon.png" alt="quote icon">
-							</div>
-							<p>
-								Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute ir cm id est laborum.
-							</p>
-							<div class="quote-author d-flex align-items-center justify-content-center">
-								<div class="image-block">
-									<img class="img-fluid" src="image/testimonial/testimonial-author-1.jpg" alt="testimonial author">
-								</div>
-								<h4>James Anderson<span>Web Developer</span></h4>
-							</div>
-
-						</div>
-					</div>
-					<div class="testimonial-item swiper-slide">
-						<div class="item-wrapper">
-							<div class="quote-icon">
-								<img src="image/quote-icon.png" alt="quote icon">
-							</div>
-							<p>
-								Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute ir cm id est laborum.
-							</p>
-							<div class="quote-author d-flex align-items-center justify-content-center">
-								<div class="image-block">
-									<img class="img-fluid" src="image/testimonial/testimonial-author-3.jpg" alt="testimonial author">
-								</div>
-								<h4>Dona Josefine<span>Web Developer</span></h4>
-							</div>
-
-						</div>
-					</div>
-					<div class="testimonial-item swiper-slide">
-						<div class="item-wrapper">
-							<div class="quote-icon">
-								<img src="image/quote-icon.png" alt="quote icon">
-							</div>
-							<p>
-								Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute ir cm id est laborum.
-							</p>
-							<div class="quote-author d-flex align-items-center justify-content-center">
-								<div class="image-block">
-									<img class="img-fluid" src="image/testimonial/testimonial-author-4.jpg" alt="testimonial author">
-								</div>
-								<h4>Mark Anthony <span>Web Developer</span></h4>
-							</div>
-
-						</div>
-					</div>
-					<div class="testimonial-item swiper-slide">
-						<div class="item-wrapper">
-							<div class="quote-icon">
-								<img src="image/quote-icon.png" alt="quote icon">
-							</div>
-							<p>
-								Ut enim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute ir cm id est laborum.
-							</p>
-							<div class="quote-author d-flex align-items-center justify-content-center">
-								<div class="image-block">
-									<img class="img-fluid" src="image/testimonial/testimonial-author-2.jpg" alt="testimonial author">
-								</div>
-								<h4>Sanjida Ema<span>Web Developer</span></h4>
-							</div>
-
-						</div>
-					</div>
-				</div>
-				<div class="swiper-pagination"></div>
-			</div>
-		</div>
-	</section> -->
-
-
-	<!-- PARTNER SECTION -->
-	<!-- <section class="partner-section" id="partner-section">
-		<div class="container">
-
-			<div class="section-title dark visually-hidden">
-				<h2>Partners</h2>
-			</div>
-
-			<div class="partnerCarousel">
-				<div class="swiper-wrapper">
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_1.png" alt="partner logo 01">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_2.png" alt="partner logo 02">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_3.png" alt="partner logo 03">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_4.png" alt="partner logo 04">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_5.png" alt="partner logo 05">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_6.png" alt="partner logo 06">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_7.png" alt="partner logo 07">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_8.png" alt="partner logo 08">
-						</div>
-					</div>
-					<div class="swiper-slide">
-						<div class="image-wrapper">
-							<img src="image/partner/partner_logo_9.png" alt="partner logo 09">
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section> -->
-
-	<!-- CONTACT SECTION -->
-	<section class="contact-section section-block" id="contact-section">
-		<div class="container">
-			<div class="section-title">
-				<h2>Get in Touch</h2>
-				<p class="lead">
-					Lets talk about code, design, Toontown, or anything else!
-				</p>
-			</div><!-- .section-title -->
-
-			<div class="row contact-options">
-				<div class="col-lg-4 d-flex justify-content-xxl-center align-items-xl-center" data-aos="fade-down" data-aos-duration="1000">
-					<div class="icon-box"><i class="pe-7s-map-marker"></i></div>
-					<div class="content-wrapper">
-						<h4>Address</h4>
-						<address>Ventura, California</address>
-					</div>
-				</div>
-				<div class="col-lg-4 d-flex justify-content-xxl-center align-items-xl-center" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
-					<div class="icon-box"><i class="pe-7s-call"></i></div>
-					<div class="content-wrapper">
-						<h4>Phone</h4>
-						<a href="#">8057467123</a>
-					</div>
-				</div>
-				<div class="col-lg-4 d-flex justify-content-xxl-center align-items-xl-center" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="400">
-					<div class="icon-box"><i class="pe-7s-mail"></i></div>
-					<div class="content-wrapper">
-						<h4>Email</h4>
-						<a href="#">contact@zachstallings.dev</a>
-					</div>
-				</div>
-			</div> <!-- .row -->
-
-			<div class="row">
-				<div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="600">
-					<div class="map-wrapper" id="mapwrapper">
-
-					</div>
-				</div>
-				<div class="col-lg-6 form-block" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="1100">
-					<h3>Write me a message!</h3>
-					<div class="form-message">
-						<p></p>
-					</div>
-					<form class="row g-3" id="fungi-contact" method="POST" action="https://formspree.io/f/xnqkzdar">
-						<!-- Success Message -->
-						<div id="successMessage" style="display: none; color: green;">Message successfully sent</div>
-
-						<div class="col-md-6">
-							<div class="input-group mb-3">
-								<label for="inputName" class="form-label visually-hidden">Name</label>
-								<input type="text" class="form-control" id="inputName" placeholder="Name*" name="name" required>
-							</div>
-						</div>
-						<div class="col-md-6">
-							<div class="input-group mb-3">
-								<label for="inputEmail" class="form-label visually-hidden">Email</label>
-								<input type="email" class="form-control" id="inputEmail" name="email" placeholder="Email*" required>
-							</div>
-						</div>
-						<div class="col-md-12">
-							<label for="inputMessage" class="form-label visually-hidden">Message</label>
-							<textarea class="form-control mb-3" id="inputMessage" name="message" placeholder="Your message here*" required></textarea>
-							<button type="submit" class="btn btn-main" name="submit">Send Message</button>
-						</div>
-					</form>
-				</div>
-
-				<script>
-					document.getElementById('fungi-contact').addEventListener('submit', function() {
-						document.getElementById('successMessage').style.display = 'block';
-					});
-				</script>
-			</div> <!-- .row -->
-		</div> <!-- .container -->
-		<!-- <div class="design-elements">
-			<img class="de-contact-1 elem-updown" src="image/design-elements/contact-element-1.png" alt="contact element 1">
-			<img class="de-contact-2 elem-updown" src="image/design-elements/contact-element-2.png" alt="contact element 2">
-		</div> .design-elements -->
-	</section> <!-- .contact-section -->
-
-	<!-- SITE FOOTER -->
-	<footer class="site-footer" id="site-footer">
-		<div class="container">
-			<div class="row align-items-center justify-content-center">
-				<div class="col-lg-6 text-center branding-block">
-					<div class="bottom-head">
-					<i class="fa-solid fa-code" style="color: #ffffff;"></i>
-					<span>Zach Stallings</span>
-				</div>
-					<!-- <p>
-						I'm going to finish the footer later. I'm tired and recovering from COVID.
-					</p> -->
-					<ul class="list-inline footer-social">
-						<li class="list-inline-item"><a href="https://github.com/zachary5939" target="_blank" ><i class="fab fa-github fa-2x"></i></a></li>
-						<li class="list-inline-item"><a href="https://www.linkedin.com/in/zachstallings/" target="_blank" ><i class="fab fa-linkedin fa-2x"></i></a></li>
-					</ul>
-				</div>
-
-			</div> <!-- .row -->
-			<div class="back-to-top"><a href="#site-header"><i class="bi bi-box-arrow-up"></i></a></div>
-			<div class="row footer-bottom">
-				<!-- <div class="col-md-6">
-					<p>All rights reserved &copy; 2023 <strong> Zach Stallings</strong></p>
-				</div> -->
-			</div> <!-- .footer-bottom -->
-		</div> <!-- .container -->
-	</footer> <!-- .site-footer -->
-
-<script src="js/jquery.js"></script>
-<script src="js/popper.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<script src="js/imagesloaded.pkgd.min.js"></script>
-<script src="js/isotope.pkgd.min.js"></script>
-<script src="js/swiper-bundle.min.js"></script>
-<script src="js/leaflet.js"></script>
-<script src="js/jquery.waypoints.min.js"></script>
-<script src="js/jquery.counterup.min.js"></script>
-<script src="js/aos.js"></script>
-<script src="js/jquery.preloadinator.min.js"></script>
-<script src="js/vanilla-tilt.min.js"></script>
-<script src="js/particles.min.js"></script>
-<script src="js/typer.js"></script>
-<script src="js/script.js"></script>
-<script src="js/ttr_gif_switching.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
