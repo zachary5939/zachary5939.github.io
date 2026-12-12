@@ -1,0 +1,444 @@
+/* zachstallings.dev
+   One page, one stylesheet, no build step.
+   Colors and sizes live in :root. */
+
+@font-face {
+  font-family: "Schibsted Grotesk";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../assets/fonts/schibsted-grotesk-latin.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light;
+  --ink: #000;
+  --muted: #595959;
+  --line: #dcdcdc;
+  --page: #fff;
+  --link: #1a3cff;
+  --built: #1a3cff;   /* square marker: things I built */
+  --tested: #0b8f4d;  /* round marker: things I tested */
+  --measure: 36em;
+  --gutter: 32px;
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3, p, ul, dl, dd { margin: 0; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+
+/* Keep a single word from being left alone on the last line. */
+h1, h2, h3 { text-wrap: balance; }
+p, dd, li { text-wrap: pretty; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+}
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+}
+a:not(.button):not(.skip):focus-visible { border-radius: 2px; }
+
+.skip {
+  position: absolute;
+  left: 12px;
+  top: -60px;
+  z-index: 10;
+  padding: 10px 14px;
+  background: var(--ink);
+  color: #fff;
+  border-radius: 6px;
+}
+.skip:focus { top: 12px; }
+
+.wrap {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+/* ---------- Intro ---------- */
+
+.intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 48px;
+  align-items: center;
+  padding: 60px 0 44px;
+}
+.intro__name {
+  font-size: clamp(2.5rem, 5.2vw, 3.9rem);
+  font-weight: 600;
+  letter-spacing: -0.032em;
+  line-height: 1.02;
+}
+.intro__lede {
+  max-width: 29em;
+  margin-top: 18px;
+  font-size: 1.34rem;
+  line-height: 1.4;
+  letter-spacing: -0.006em;
+}
+.intro__sub {
+  max-width: 37em;
+  margin-top: 12px;
+  color: var(--muted);
+}
+.intro__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+  margin-top: 26px;
+}
+.button {
+  display: inline-block;
+  padding: 11px 18px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: #fff;
+  font-weight: 500;
+  text-decoration: none;
+}
+.button:hover { background: #2b2b2b; }
+.intro__portrait {
+  width: 168px;
+  height: 168px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding: 18px 0 60px;
+  border-top: 1px solid var(--ink);
+}
+.section__title {
+  margin-bottom: 24px;
+  font-size: 1.3rem;
+  font-weight: 600;
+  letter-spacing: -0.012em;
+  line-height: 1.2;
+}
+
+/* ---------- Projects ---------- */
+
+.shot-link { display: block; }
+.shot {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #ececec;
+  outline: 1px solid rgb(0 0 0 / 0.08);
+  outline-offset: -1px;
+}
+
+.feature {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 36px;
+  align-items: center;
+}
+.feature > .shot-link { align-self: start; }
+.feature + .feature { margin-top: 48px; }
+.feature__body { container-type: inline-size; }
+.feature__title {
+  font-size: clamp(1.5rem, 7.5vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.022em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.feature__desc {
+  max-width: var(--measure);
+  margin-top: 10px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 34px;
+  margin-top: 22px;
+}
+.stats__num {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.stats__label {
+  color: var(--muted);
+  font-size: 0.93rem;
+}
+/* When the three figures don't fit on one line, list them instead of wrapping two and one. */
+@container (max-width: 398px) {
+  .stats {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .stats li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .stats__num { font-size: 1.25rem; }
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 52px;
+}
+/* Each card is image, title, description, kind. Sharing the rows keeps the
+   three cards' text lined up when one title wraps. */
+@supports (grid-template-rows: subgrid) {
+  .card {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 4;
+    row-gap: 0;
+  }
+}
+.card__title {
+  margin-top: 14px;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.25;
+}
+.card__desc { margin-top: 4px; }
+
+/* "Built with …" / "Tested as …": the square and the dot say which side of my work a project shows. */
+.kind {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.93rem;
+  text-wrap: balance;
+}
+.feature .kind { margin-top: 22px; }
+.kind::before {
+  content: "";
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--built);
+}
+.kind--tested::before {
+  border-radius: 50%;
+  background: var(--tested);
+}
+
+/* ---------- Résumé rows ---------- */
+
+.row {
+  display: grid;
+  grid-template-columns: 180px 250px minmax(0, 1fr);
+  gap: 26px;
+  align-items: baseline;
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.rows > .row:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+.rows > .row:last-child { padding-bottom: 0; }
+.row--pair { grid-template-columns: 180px minmax(0, 1fr); }
+.row--pair dd { max-width: 40em; }
+.row__when,
+.row__label {
+  color: var(--muted);
+  font-size: 0.95rem;
+  font-variant-numeric: tabular-nums;
+}
+/* In the HTML the dates follow the job title, so they are read out with the
+   right job. On screen they sit in the first column. */
+.row__when { order: -1; }
+.row__role {
+  font-size: inherit;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.row__org {
+  margin-top: 2px;
+  color: var(--muted);
+}
+.row__what { max-width: var(--measure); }
+
+/* ---------- Footer ---------- */
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px 24px;
+  padding: 14px 0 42px;
+  border-top: 1px solid var(--ink);
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.footer__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 22px;
+}
+.footer__links a { padding-block: 6px; }
+
+/* ---------- Narrow screens ----------
+   Breakpoints are in em so they also respond to a larger default text size.
+   53.75em is 860px and 38.75em is 620px at the usual 16px. */
+
+@media (max-width: 53.75em) {
+  :root { --gutter: 20px; }
+  .intro {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 26px;
+    padding: 36px 0;
+  }
+  .intro__portrait {
+    order: -1;
+    width: 96px;
+    height: 96px;
+    border-radius: 16px;
+  }
+  .intro__lede { font-size: 1.22rem; }
+  .feature {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+  .feature + .feature { margin-top: 44px; }
+  .feature .kind { margin-top: 16px; }
+  .cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+    margin-top: 44px;
+  }
+  .row,
+  .row--pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .row__what { margin-top: 6px; }
+  .section { padding-bottom: 48px; }
+}
+
+/* Phones: the email button takes the full width. */
+@media (max-width: 30em) {
+  .button {
+    flex: 1 0 100%;
+    text-align: center;
+  }
+}
+
+/* Tablets: cards go two-up so three never get squeezed, and the third
+   lies on its side to fill the second row. */
+@media (min-width: 38.75em) and (max-width: 53.75em) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px 24px;
+  }
+}
+@media screen and (min-width: 38.75em) and (max-width: 53.75em) {
+  .card:last-child {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: 1fr auto auto auto 1fr;
+    column-gap: 24px;
+  }
+  .card:last-child > .shot-link {
+    grid-column: 1;
+    grid-row: 1 / -1;
+  }
+  .card:last-child > :not(.shot-link) { grid-column: 2; }
+  .card:last-child .card__title {
+    grid-row: 2;
+    margin-top: 0;
+  }
+  .card:last-child .card__desc { grid-row: 3; }
+  .card:last-child .kind { grid-row: 4; }
+}
+
+/* ---------- Print: a plain text version ---------- */
+
+@media print {
+  :root {
+    --gutter: 0px;
+    font-size: 10pt;
+  }
+  .skip, .intro__portrait, .shot-link { display: none; }
+  a { color: inherit; text-decoration: none; }
+  .intro { padding: 0 0 14pt; }
+  .intro__name { font-size: 24pt; }
+  .button {
+    padding: 0;
+    background: none;
+    color: inherit;
+    font-weight: inherit;
+  }
+  .intro__links a[href^="http"]::after { content: ": " attr(href); }
+  .section { padding: 8pt 0 14pt; }
+  .section__title {
+    margin-bottom: 10pt;
+    break-after: avoid;
+  }
+  .feature { grid-template-columns: 1fr; }
+  .feature + .feature { margin-top: 12pt; }
+  .cards {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14pt;
+    margin-top: 12pt;
+  }
+  .card {
+    display: block;
+    grid-row: auto;
+  }
+  .row {
+    grid-template-columns: 11em 15.5em minmax(0, 1fr);
+    gap: 12pt;
+    padding: 8pt 0;
+  }
+  .row--pair { grid-template-columns: 11em minmax(0, 1fr); }
+  .row__what {
+    max-width: none;
+    margin-top: 0;
+  }
+  .kind::before {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .footer { padding: 10pt 0 0; }
+  .footer__links a[href^="http"] { display: none; }
+  .feature, .card, .row { break-inside: avoid; }
+}

@@ -1,228 +1,199 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zachary Stallings | Full Stack Software Engineer and QA Engineer</title>
-  <meta name="description" content="Portfolio of Zachary Stallings, a Full Stack Software Engineer and QA Engineer based in Ventura, California. Currently at QA Wolf, building for Toontown Rewritten and Toontown Content Packs.">
-  <meta name="theme-color" content="#0a0b0d">
-  <meta property="og:title" content="Zachary Stallings">
-  <meta property="og:description" content="Full Stack Software Engineer and QA Engineer.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zachary Stallings | Software engineer and QA engineer</title>
+  <meta name="description" content="I’m Zachary Stallings, a software engineer and QA engineer in Ventura, California. I build web apps with Django and React and write tests with Playwright.">
+  <link rel="canonical" href="https://www.zachstallings.dev/">
+
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Zachary Stallings">
+  <meta property="og:url" content="https://www.zachstallings.dev/">
+  <meta property="og:title" content="Zachary Stallings | Software engineer and QA engineer">
+  <meta property="og:description" content="I build web apps with Django and React and write end-to-end tests with Playwright and Appium.">
+  <meta property="og:image" content="https://www.zachstallings.dev/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Zachary Stallings, full stack software engineer and QA engineer, Ventura, California">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zachary Stallings",
+    "url": "https://www.zachstallings.dev/",
+    "image": "https://www.zachstallings.dev/assets/img/zachary-stallings-400.jpg",
+    "jobTitle": "Full stack software engineer and QA engineer",
+    "email": "mailto:contact@zachstallings.dev",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Ventura",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "sameAs": [
+      "https://github.com/zachary5939",
+      "https://www.linkedin.com/in/zachstallings/"
+    ]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="nav" id="nav">
-    <div class="nav__inner">
-      <a href="#top" class="nav__brand" aria-label="Back to top">
-        <span class="nav__mark" aria-hidden="true">ZS</span>
-        <span class="nav__name">Zachary Stallings</span>
-      </a>
-      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
-        <span></span><span></span>
-      </button>
-      <nav class="nav__links" id="navLinks" aria-label="Primary">
-        <a href="#about" data-nav>About</a>
-        <a href="#experience" data-nav>Experience</a>
-        <a href="#projects" data-nav>Projects</a>
-        <a href="#skills" data-nav>Skills</a>
-        <a href="#contact" data-nav>Contact</a>
-        <a href="mailto:contact@zachstallings.dev" class="btn btn--primary btn--small nav__cta">Get in touch</a>
-      </nav>
-    </div>
-  </header>
+  <div class="wrap">
 
-  <main id="main">
+    <header class="intro">
+      <div>
+        <h1 class="intro__name">Zachary Stallings</h1>
+        <p class="intro__lede">I’m a full stack software engineer and QA engineer in Ventura, California. I build web apps with Django and React and write end-to-end tests with Playwright and Appium.</p>
+        <p class="intro__sub">Most recently I was a QA engineer at QA Wolf, from February 2025 to December 2026. At Toontown Rewritten, a fan-made revival of Disney’s Toontown Online, I’ve tested the game since 2021 and worked on the website since 2023, where I’m now the main engineer. I’m looking for my next role as a software engineer or QA engineer.</p>
+        <nav class="intro__links" aria-label="Contact">
+          <a class="button" href="mailto:contact@zachstallings.dev">contact@zachstallings.dev</a>
+          <a href="https://github.com/zachary5939">GitHub</a>
+          <a href="https://www.linkedin.com/in/zachstallings/">LinkedIn</a>
+          <a href="assets/Zachary-Stallings-Resume.pdf">Résumé (PDF)</a>
+        </nav>
+      </div>
+      <img class="intro__portrait" src="assets/img/zachary-stallings-400.jpg" srcset="assets/img/zachary-stallings-192.jpg 192w, assets/img/zachary-stallings-400.jpg 400w" sizes="(max-width: 860px) 96px, 168px" width="400" height="400" alt="Portrait of Zachary Stallings">
+    </header>
 
-    <!-- Hero / Introduction -->
-    <section class="hero" id="top">
-      <div class="hero__bg" aria-hidden="true"></div>
-      <div class="container hero__grid">
-        <div class="hero__content">
-          <p class="eyebrow reveal">
-            <span class="status"><span class="status__dot" aria-hidden="true"></span>Currently at QA Wolf</span>
-            <span class="eyebrow__sep" aria-hidden="true">/</span>
-            <span>Ventura, California</span>
-          </p>
-          <h1 class="hero__title reveal" data-delay="1">Zachary<br>Stallings<span class="accent">.</span></h1>
-          <p class="hero__role reveal" data-delay="2">Full Stack Software Engineer <span class="nowrap"><span class="hero__amp">and</span> QA Engineer</span></p>
-          <p class="hero__rotator reveal" data-delay="2">I build for the web, then I <span class="rotator" id="rotator"></span></p>
-          <p class="hero__text reveal" data-delay="3">
-            At <strong>QA Wolf</strong> I write and maintain Playwright and Appium test suites for web, iOS, and Android.
-            Outside of work I build web experiences for <strong>Toontown Rewritten</strong> and run
-            <strong>Toontown Content Packs</strong>, a community platform with over 800,000 downloads.
-          </p>
-          <div class="hero__actions reveal" data-delay="3">
-            <a href="#projects" class="btn btn--primary">See my projects</a>
-            <a href="#contact" class="btn btn--ghost">Contact me</a>
+    <main id="main">
+
+      <section class="section" aria-labelledby="projects">
+        <h2 class="section__title" id="projects">Projects</h2>
+
+        <article class="feature">
+          <a class="shot-link" href="https://contentpacks.net/" tabindex="-1"><img class="shot" src="assets/img/contentpacks-800.jpg" srcset="assets/img/contentpacks-800.jpg 800w, assets/img/contentpacks-1240.jpg 1240w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1160px) calc(58.3vw - 58px), 618px" width="1240" height="775" alt="Toontown Content Packs homepage: the site’s logo over a sunset sea, with a Browse Packs button" fetchpriority="high"></a>
+          <div class="feature__body">
+            <h3 class="feature__title"><a href="https://contentpacks.net/">Toontown Content Packs</a></h3>
+            <p class="feature__desc">A site where players share texture packs, music packs and mods for Toontown Rewritten and Corporate Clash. I started it in 2014 as plain HTML and CSS. In 2026 I rebuilt it as a full stack app with two-factor login and a review queue.</p>
+            <ul class="stats">
+              <li><span class="stats__num">800,000+</span> <span class="stats__label">downloads</span></li>
+              <li><span class="stats__num">~8,000</span> <span class="stats__label">visitors a month</span></li>
+              <li><span class="stats__num">140+</span> <span class="stats__label">packs published</span></li>
+            </ul>
+            <p class="kind">Built with React, Redux, Express, PostgreSQL, AWS S3 and Cloudflare R2</p>
           </div>
-        </div>
-        <div class="hero__media reveal" data-delay="2">
-          <div class="portrait__frame" aria-hidden="true"></div>
-          <div class="portrait">
-            <img src="assets/img/zach.jpg" alt="Zachary Stallings smiling in front of the Hollywood hills at sunset" width="960" height="960" fetchpriority="high">
+        </article>
+
+        <article class="feature">
+          <a class="shot-link" href="https://www.toontownrewritten.com/" tabindex="-1"><img class="shot" src="assets/img/toontown-rewritten-800.jpg" srcset="assets/img/toontown-rewritten-800.jpg 800w, assets/img/toontown-rewritten-1240.jpg 1240w" sizes="(max-width: 860px) calc(100vw - 40px), (max-width: 1160px) calc(58.3vw - 58px), 618px" width="1240" height="775" alt="toontownrewritten.com homepage: the game’s logo and a Play Now button over artwork of Toons facing Cogs, with the latest news below" loading="lazy" decoding="async"></a>
+          <div class="feature__body">
+            <h3 class="feature__title"><a href="https://www.toontownrewritten.com/">toontownrewritten<wbr>.com</a></h3>
+            <p class="feature__desc">The website for Toontown Rewritten, a game with over two million registered players. I helped rebuild it in Python and Django in 2024, replacing a legacy Java backend, and I maintain it as the main engineer. I also built staff tools connected to the live game, so staff can publish news, moderate in-game chat and review player-submitted character names.</p>
+            <p class="kind">Built with Python, Django and Redis, tested with Playwright</p>
           </div>
-          <div class="portrait__tag">
-            <strong>Since 2014</strong>
-            <span>Building for the web</span>
+        </article>
+
+        <div class="cards">
+          <article class="card">
+            <a class="shot-link" href="https://www.toontownrewritten.com/undernewmanagement" tabindex="-1"><img class="shot" src="assets/img/under-new-management-800.jpg" srcset="assets/img/under-new-management-400.jpg 400w, assets/img/under-new-management-800.jpg 800w" sizes="(max-width: 619px) calc(100vw - 40px), (max-width: 860px) calc(50vw - 32px), (max-width: 1160px) calc(33.3vw - 41px), 346px" width="800" height="500" alt="Under New Management launch page: a framed trailer on a wood-paneled office wall above a brass plaque" loading="lazy" decoding="async"></a>
+            <h3 class="card__title"><a href="https://www.toontownrewritten.com/undernewmanagement">Under New Management launch page</a></h3>
+            <p class="card__desc">A single-page site for a Toontown Rewritten game update. I built it with brand artists and UX designers to match the update’s look.</p>
+            <p class="kind">Built with HTML, SCSS, JavaScript and Django</p>
+          </article>
+
+          <article class="card">
+            <a class="shot-link" href="https://www.toontownrewritten.com/toonfest/columbus" tabindex="-1"><img class="shot" src="assets/img/toonfest-800.jpg" srcset="assets/img/toonfest-400.jpg 400w, assets/img/toonfest-800.jpg 800w" sizes="(max-width: 619px) calc(100vw - 40px), (max-width: 860px) calc(50vw - 32px), (max-width: 1160px) calc(33.3vw - 41px), 346px" width="800" height="500" alt="ToonFest Columbus event page, with the event logo, dates and ticket buttons" loading="lazy" decoding="async"></a>
+            <h3 class="card__title">ToonFest event pages</h3>
+            <p class="card__desc">I built pages for Toontown Rewritten’s in-person events in <a href="https://www.toontownrewritten.com/toonfest/columbus">Columbus</a> and <a href="https://www.toontownrewritten.com/toonfest/oklahomacity">Oklahoma City</a>. They share one structure and each has its own look.</p>
+            <p class="kind">Built with HTML, SCSS, JavaScript and Django</p>
+          </article>
+
+          <article class="card">
+            <a class="shot-link" href="https://www.toontownrewritten.com/news/item/1019/toontown-remastered-an-ice-improvement" tabindex="-1"><img class="shot" src="assets/img/brrrgh-800.jpg" srcset="assets/img/brrrgh-400.jpg 400w, assets/img/brrrgh-800.jpg 800w" sizes="(max-width: 619px) calc(100vw - 40px), (max-width: 860px) calc(50vw - 32px), (max-width: 1160px) calc(33.3vw - 41px), 346px" width="800" height="450" alt="A Toon holding a sparkler in the snowy, remastered Brrrgh playground" loading="lazy" decoding="async"></a>
+            <h3 class="card__title"><a href="https://www.toontownrewritten.com/news/item/1019/toontown-remastered-an-ice-improvement">The Brrrgh Remastered</a></h3>
+            <p class="card__desc">A remastered Toontown Rewritten area with new ice skating. I led the manual QA team. We tested skating for exploits and motion sickness.</p>
+            <p class="kind kind--tested">Tested as QA director, 2025</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="experience">
+        <h2 class="section__title" id="experience">Experience</h2>
+
+        <div class="rows">
+          <article class="row">
+            <div>
+              <h3 class="row__role">QA Engineer</h3>
+              <p class="row__org">QA Wolf, full-time, remote</p>
+            </div>
+            <p class="row__when">Feb 2025 to Dec 2026</p>
+            <p class="row__what">I wrote and maintained end-to-end tests in TypeScript for customers’ web, Windows, macOS, Electron, iOS and Android apps, using Playwright, Appium and the Page Object Model. I triaged suite failures and bugs for each customer and kept triage time under the SLA in their contract. I managed large accounts, talked with their teams daily and answered requests in under five minutes. I documented what each suite covered and where the gaps were. Customers included Figma, Grafana, Braintrust, DoorDash, HireVue, Drata and others.</p>
+          </article>
+
+          <article class="row">
+            <div>
+              <h3 class="row__role">Full Stack Software Engineer</h3>
+              <p class="row__org">Toontown Rewritten</p>
+            </div>
+            <p class="row__when">Jun 2023 to now</p>
+            <p class="row__what">I helped rebuild toontownrewritten.com from Java to Django and now maintain it. I build launch pages for game updates and in-person events, and staff tools that connect to the live game. I set up and run the site’s Playwright tests, which run in GitLab CI and block the release if they fail. I was also design director and front-end engineer for a new game launcher, where I led the design team, ran weekly syncs and wrote user stories.</p>
+          </article>
+
+          <article class="row">
+            <div>
+              <h3 class="row__role">QA Tester, now QA Director</h3>
+              <p class="row__org">Toontown Rewritten</p>
+            </div>
+            <p class="row__when">Apr 2021 to now</p>
+            <p class="row__what">I started as a manual game tester, writing reproducible bug reports. I’m now QA director for Toontown Remastered, a project that recreates the game’s early-2000s assets. I write test cases and lead the manual QA team through collision and texture testing.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="tools">
+        <h2 class="section__title" id="tools">Tools and education</h2>
+
+        <dl class="rows">
+          <div class="row row--pair">
+            <dt class="row__label">Languages</dt>
+            <dd>JavaScript, TypeScript, Python, SQL, HTML, CSS and SCSS</dd>
           </div>
-        </div>
-      </div>
-      <div class="scroll-cue" aria-hidden="true">
-        <span class="mono">Scroll</span>
-        <span class="scroll-cue__line"></span>
-      </div>
-    </section>
-
-    <!-- Tech ticker -->
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker__track" id="tickerTrack"></div>
-    </div>
-
-    <!-- About -->
-    <section class="section about" id="about">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="section__num mono">01</span>
-          <h2 class="section__title">About</h2>
-        </div>
-        <div class="about__grid">
-          <div class="about__statement reveal">
-            <p class="statement">I build web apps, then I try my hardest to <em>break them.</em></p>
+          <div class="row row--pair">
+            <dt class="row__label">Testing</dt>
+            <dd>Playwright, Appium, Page Object Model, end-to-end test automation, manual QA, test planning, bug triage and suite failure triage</dd>
           </div>
-          <div class="about__body reveal" data-delay="1">
-            <p>
-              Most engineers pick a side. I never did. I started building for the web in 2014 with a simple HTML and CSS site for
-              <strong>Toontown Content Packs</strong>. Twelve years later that same site is a full stack platform with user accounts,
-              creator profiles, two-factor authentication, and over 800,000 downloads.
-            </p>
-            <p>
-              Along the way I graduated from <strong>App Academy</strong>, spent years shipping web experiences and directing QA for
-              <strong>Toontown Rewritten</strong>, and joined <strong>QA Wolf</strong>, where I write and maintain automated test suites
-              for companies like Rippling, Rivian, and HireVue.
-            </p>
-            <p>
-              Building things and testing things use the same muscle: caring about the details nobody else notices.
-            </p>
+          <div class="row row--pair">
+            <dt class="row__label">Web</dt>
+            <dd>React, Redux, Node.js, Express, Django, Flask, WebSockets and REST APIs</dd>
           </div>
-        </div>
-        <ul class="stats reveal" data-delay="1">
-          <li>
-            <span class="stats__num" data-count="800000" data-suffix="+">0</span>
-            <span class="stats__label">Content Pack downloads</span>
-          </li>
-          <li>
-            <span class="stats__num" data-count="9000">0</span>
-            <span class="stats__label">Unique visitors every month</span>
-          </li>
-          <li>
-            <span class="stats__num" data-count="100" data-suffix="+">0</span>
-            <span class="stats__label">Content creators with accounts</span>
-          </li>
-          <li>
-            <span class="stats__num" data-count="5" data-suffix=" min">0</span>
-            <span class="stats__label">Client response window at QA Wolf</span>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section" id="experience">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="section__num mono">02</span>
-          <h2 class="section__title">Experience</h2>
-          <p class="section__lede">Where I have worked, and what I was responsible for.</p>
-        </div>
-        <div class="timeline" id="timeline"></div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section projects" id="projects">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="section__num mono">03</span>
-          <h2 class="section__title">Projects</h2>
-          <p class="section__lede">Things I have built and tested. Swipe, tap a side card, or use the arrows to browse.</p>
-        </div>
-      </div>
-
-      <div class="stage reveal" id="stage" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Project carousel">
-        <div class="scene" id="scene"></div>
-      </div>
-
-      <div class="container">
-        <div class="project-bar reveal" id="projectBar">
-          <button class="icon-btn" id="prevProject" type="button" aria-label="Previous project">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <span class="projects__counter mono"><span id="projCur">01</span> / <span id="projTotal">01</span></span>
-          <div class="project-index" id="projectIndex" role="group" aria-label="All projects"></div>
-          <button class="icon-btn" id="nextProject" type="button" aria-label="Next project">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
-          </button>
-        </div>
-        <div class="project-details" id="projectDetails" aria-live="polite"></div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section skills" id="skills">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="section__num mono">04</span>
-          <h2 class="section__title">Skills</h2>
-          <p class="section__lede">Tools I reach for regularly, grouped by where they live in the stack.</p>
-        </div>
-        <div class="skills__list" id="skillsList"></div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section contact" id="contact">
-      <div class="container">
-        <div class="section__head reveal">
-          <span class="section__num mono">05</span>
-          <h2 class="section__title">Contact</h2>
-        </div>
-        <p class="contact__statement reveal">Have a role, a&nbsp;project, or a&nbsp;bug nobody can find? <em>Let's talk.</em></p>
-        <div class="contact__cards">
-          <div class="contact-card reveal">
-            <span class="contact-card__label mono">Email</span>
-            <a class="contact-card__value" href="mailto:contact@zachstallings.dev">contact@<wbr>zachstallings.dev</a>
-            <button class="btn btn--ghost btn--small" type="button" data-copy="contact@zachstallings.dev">Copy</button>
+          <div class="row row--pair">
+            <dt class="row__label">Data and infrastructure</dt>
+            <dd>PostgreSQL, SQLite, Redis, Sequelize, SQLAlchemy, AWS S3, Cloudflare R2, Docker, Git and GitLab CI/CD</dd>
           </div>
-          <div class="contact-card reveal" data-delay="1">
-            <span class="contact-card__label mono">Phone</span>
-            <a class="contact-card__value" href="tel:+18057467123">805-746-7123</a>
-            <button class="btn btn--ghost btn--small" type="button" data-copy="805-746-7123">Copy</button>
+          <div class="row row--pair">
+            <dt class="row__label">Education</dt>
+            <dd>App Academy, full stack software engineering bootcamp, 2023</dd>
           </div>
-        </div>
-        <div class="contact__links reveal" id="socialLinks"></div>
-      </div>
-    </section>
+          <div class="row row--pair">
+            <dt class="row__label">Code</dt>
+            <dd>The code for Toontown Content Packs and toontownrewritten.com isn’t public. Two projects I built at App Academy in 2023 are on GitHub: <a href="https://github.com/zachary5939/discord-clone">Slacord</a>, a Discord-style chat app made with three other engineers, and <a href="https://github.com/zachary5939/Amazing">Amazing</a>, an Amazon-style store I made on my own.</dd>
+          </div>
+        </dl>
+      </section>
 
-  </main>
+    </main>
 
-  <footer class="footer">
-    <div class="container footer__inner">
-      <span>&copy; <span id="year">2026</span> Zachary Stallings</span>
-      <span>Built with HTML, CSS, and JavaScript. No frameworks, no build step.</span>
-      <a href="#top" class="footer__top">Back to top</a>
-    </div>
-  </footer>
+    <footer class="footer">
+      <p>&copy; 2026 Zachary Stallings</p>
+      <p class="footer__links">
+        <a href="mailto:contact@zachstallings.dev">contact@zachstallings.dev</a>
+        <a href="https://github.com/zachary5939">GitHub</a>
+        <a href="https://www.linkedin.com/in/zachstallings/">LinkedIn</a>
+      </p>
+    </footer>
 
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="js/data.js"></script>
-  <script src="js/main.js"></script>
+  </div>
 </body>
 </html>
